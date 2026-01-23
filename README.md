@@ -1,107 +1,53 @@
-# 📋 C Project - Event Management System
+# Vent Management System
 
-![C](https://img.shields.io/badge/C-100%25-blue? style=flat-square&logo=c)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+[![CI](https://img.shields.io/github/actions/workflow/status/OWNER/REPO/ci.yml?branch=main)](https://github.com/OWNER/REPO/actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Language](https://img.shields.io/badge/language-C-orange.svg)]()
 
-> A comprehensive C-based event management system with clean architecture and efficient data handling.
+Vent Management System — a lightweight, portable C-based CLI for managing vents and running demos. This repository contains the source, build system, example configuration, and tests so you can build, run, and contribute quickly.
 
----
+Highlights
+- Clean CLI with colorized output and ASCII banner
+- Build with Makefile or use the included CMake scaffold (coming soon)
+- CI: GitHub Actions to build and run tests on pushes and PRs
+- Contributor-friendly docs and code of conduct
 
-## 📑 Table of Contents
-- [Features](#features)
-- [Project Structure](#project-structure)
-- [Getting Started](#getting-started)
-- [Usage](#usage)
-- [Code Structure](#code-structure)
-- [Contributing](#contributing)
+Quick start
+1. Clone:
+   git clone https://github.com/Sadman-Devx/c-project.git
+   cd c-project
 
----
+2. Build:
+   make
 
-## ✨ Features
+3. Run demo:
+   ./bin/vent-manager --demo
 
-- **Event Management**: Create, update, and delete events
-- **Data Persistence**: Efficient file handling for event storage
-- **User-Friendly Interface**: Intuitive menu-driven system
-- **Robust Error Handling**: Comprehensive input validation
-- **Memory Efficient**: Optimized C implementation
+Available commands
+- ./bin/vent-manager --help
+- ./bin/vent-manager --demo      # run a lightweight demo
+- ./bin/vent-manager --config path/to/config.cfg
 
----
+Project layout
+- src/           — C source files
+- include/       — public headers
+- configs/       — example configs
+- tests/         — unit & integration tests
+- docs/          — design notes and screenshots
+- Makefile       — default build system
+- .github/        — CI workflows
 
-## 📁 Project Structure
+Development
+- Build: `make` (produces bin/vent-manager)
+- Test:  `make test` (runs test suite)
+- Format: run `clang-format -i` if configured
+- Static analysis: run `cppcheck --enable=all src`
 
-```
-c-project/
-├── EvenMangment.c          # Main event management implementation
-├── EvenMangment            # Header/compiled version
-├── managment.c             # Additional management utilities
-├── c_practice/             # Practice and learning materials
-└── README.md               # This file
-```
+Contributing
+See CONTRIBUTING.md for workflow, style guidelines, and how to open a PR.
 
----
+License
+This project is licensed under the MIT License. See LICENSE for details.
 
-## 🚀 Getting Started
-
-### Prerequisites
-- GCC compiler (or any C compiler)
-- Linux/Unix or Windows (with GCC/MinGW)
-
-### Compilation
-
-```bash
-# Compile the main program
-gcc -o event_manager EvenMangment.c
-
-# Run the program
-./event_manager
-```
-
----
-
-## 💡 Usage
-
-```bash
-./event_manager
-```
-
-Follow the on-screen menu to:
-1. Add new events
-2. View existing events
-3. Update event details
-4. Delete events
-5. Generate reports
-
----
-
-## 🏗️ Code Structure
-
-### Main Components
-
-| File | Purpose |
-|------|---------|
-| `EvenMangment.c` | Core event management logic and main menu system |
-| `managment.c` | Supporting management functions |
-
-### Key Functions
-- Event creation and initialization
-- Data validation and error handling
-- File I/O operations
-- Menu-driven user interface
-
----
-
-## 📝 Notes
-
-- All code follows C standard library conventions
-- Proper memory management implemented
-- Modular design for easy maintenance
-
----
-
-## 📧 Contact & Support
-
-For issues or suggestions, feel free to open an issue on GitHub! 
-
----
-
-**Last Updated**: 2025-12-04
+Maintainer
+Sadman-Devx
